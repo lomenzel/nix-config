@@ -39,7 +39,8 @@ with (helper-functions { inherit lib; });
       "explorer.confirmDragAndDrop" = false;
       "git.autofetch" = true;
       "redhat.telemetry.enabled" = false;
-      "C_Cpp.intelliSenseEngine" = "disabled";
+      "C_Cpp.intelliSenseEngine" ="disabled";
+      "chat.agent.maxRequests" = 1000;
       "github.copilot.enable" = {
         "*" = false;
         "plaintext" = false;
