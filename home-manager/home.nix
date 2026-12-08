@@ -42,6 +42,7 @@ in
   home.sessionVariables = {
     EDITOR = "${pkgs-self.vim}/bin/nvim";
   };
+  stylix.targets.wayprompt.enable = lib.mkForce false;
 
   services.immich-upload = {
     enable = true;
@@ -57,7 +58,7 @@ in
       allowUnfree = true;
       permittedInsecurePackages = [
         "olm-3.2.16"
-            "radicle-node-1.10.3"
+        "radicle-node-1.10.3"
 
       ];
 
@@ -172,7 +173,7 @@ in
                 {
                   key = "r";
                   desc = "News";
-                  cmd = "${lib.getExe pkgs.kdePackages.akregator}";
+                  cmd = "${pkgs.kdePackages.akregator}/bin/akregator";
                 }
               ];
             }
@@ -216,11 +217,11 @@ in
                   desc = "Minecraft";
                   cmd = "${lib.getExe pkgs.prismlauncher}";
                 }
-                {
-                  key = "0";
-                  desc = "0 A.D.";
-                  cmd = "${lib.getExe pkgs.zeroad}";
-                }
+                # {
+                #   key = "0";
+                #   desc = "0 A.D.";
+                #   cmd = "${lib.getExe pkgs.zeroad}";
+                # }
                 {
                   key = "c";
                   desc = "Schach";
