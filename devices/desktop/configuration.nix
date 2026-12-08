@@ -45,7 +45,7 @@ in {
   systemd.services.ollama.after = ["network-online.target" "tailveil.service"];
   systemd.services.ollama.wants = ["network-online.target" "tailveil.service"];
   services.ollama = {
-    enable = true;
+    #    enable = true;
     modelsDir = "/ollama/models";
     environmentVariables = {
       OLLAMA_CONTEXT_LENGTH = "${toString (256 * 1024)}";
@@ -71,7 +71,7 @@ in {
     device = "/dev/disk/by-label/ollama";
     fsType = "ext4";
   };
-    systemd.tmpfiles.rules = [
+  systemd.tmpfiles.rules = [
     "d /ollama/models 0755 ollama ollama -"
   ];
 
