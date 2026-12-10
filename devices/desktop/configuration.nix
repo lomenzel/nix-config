@@ -211,6 +211,9 @@ in {
       "wheel"
       "docker"
     ];
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICessnJHSgC29trXi+dmOPZls62ddGALsn+EzeNn6pP7 leonard@laptop"
+    ];
   };
 
   # Allow unfree packages
